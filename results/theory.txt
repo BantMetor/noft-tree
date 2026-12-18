@@ -1,0 +1,2 @@
+10164 dominance queries OK
+fixed-cardinality extraction OK

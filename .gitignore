@@ -1,0 +1,9 @@
+/build/
+__pycache__/
+*.exe
+/noft.cpp
+/paper.md
+/test.py
+/reductions.py
+/*.txt
+/sample.*
